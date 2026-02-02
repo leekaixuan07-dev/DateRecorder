@@ -66,6 +66,13 @@ const Dashboard = ({ records, onDelete, onReorder, onSort }) => {
                 </h2>
                 <SortControls onSort={onSort} />
             </div>
+
+            {/* Download App Banner/Link */}
+            <div className="mb-6 flex justify-end" style={{ marginBottom: '1.5rem', display: 'flex', justifyContent: 'flex-end' }}>
+                <a href="DateRecorder.apk" download className="text-xs text-cyan-400 hover:text-cyan-300 flex items-center gap-1 transition-colors" style={{ fontSize: '0.75rem', color: '#22d3ee', display: 'flex', alignItems: 'center', gap: '0.25rem', textDecoration: 'none' }}>
+                    <span>📱 Download Android App</span>
+                </a>
+            </div>
             <DndContext
                 sensors={sensors}
                 collisionDetection={closestCenter}
